@@ -74,7 +74,6 @@ The processed datasets are available on Zenodo: https://zenodo.org/records/19600
 The downloaded archive is approximately 11 GB in size. After downloading, extract the archive with:
 
 ```bash
-mkdir -p /path/to/your/data/root
 tar -xvzf REAPS_datasets.tar.gz -C /path/to/your/data/root
 ```
 
