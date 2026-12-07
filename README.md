@@ -26,8 +26,8 @@ Pretrained model checkpoints are available on Zenodo: https://zenodo.org/records
 Download the archive and extract it into the `checkpoints/` directory:
 
 ```bash
-mkdir -p checkpoints
-tar -xvzf REAPS_ckpts.tar.gz -C checkpoints/
+cd path/to/REAPS
+tar -xvzf REAPS_ckpts.tar.gz
 ```
 
 ### 📏 Linear peptide binder sequence design
